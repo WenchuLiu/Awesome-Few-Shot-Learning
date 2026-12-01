@@ -122,6 +122,10 @@ Collect some papers about few-shot learning for computer vision.
   *Nathan Breslow, Seungwook Han, Daniel Hyunsoo Lee, Aayush Mishra, Anqi Liu, Daniel Khashabi.*<br>
   MIT, University of Illinois Urbana-Champaign, Johns Hopkins University<br>
   <img src="https://img.shields.io/badge/arXiv%202026-b31b1b" alt="arXiv" align="top">  <img src="https://img.shields.io/badge/In--Context%20Learning-d81b60" alt="In-Context Learning" align="top"> <img src="https://img.shields.io/badge/Multimodal%20Learning-7b1fa2" alt="Multimodal Learning" align="top">
+- **[One2multi Learning](https://www.scholar-inbox.com/paper/Tian2026ARXIV_One2multi_Learning).**<br>
+  *Heng Tian, Dequan Gong, Tingyi Chen, Shaobo Ma, Su Liu, Fubo Zhang.*<br>
+  Guangdong Institute of Intelligence Science and Technology; Faculty of Applied Sciences, Macao Polytechnic University; School of Remote Sensing Science and Technology, Sun Yat-sen University.<br>
+  <img src="https://img.shields.io/badge/arXiv%202026-b31b1b" alt="arXiv" align="top">  <img src="https://img.shields.io/badge/Object%20Detection-007ec6" alt="Object Detection" align="top">  <img src="https://img.shields.io/badge/Few--Shot%20Learning-607d8b" alt="Few-Shot Learning" align="top">
 
 ### 2025
 
