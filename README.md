@@ -33,6 +33,10 @@ Collect some papers about few-shot learning for computer vision.
 - **[Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors](https://arxiv.org/abs/2510.01934).**<br>
   *Guangyao Zhai, Yue Zhou, Xinyan Deng, Lars Heckler, Nassir Navab, Benjamin Busam.*<br>
   <img src="https://img.shields.io/badge/ICLR%202026-orange" alt="ICLR" align="top">  <img src="https://img.shields.io/badge/Anomaly%20Detection-00897b" alt="Anomaly Detection" align="top">  <a href="https://github.com/ymxlzgy/FoundAD"><img src="https://img.shields.io/github/stars/ymxlzgy/FoundAD.svg?style=social&label=Star" alt="Star" align="top"></a>
+- **[Meta-Adaptive Prompt Distillation for Few-Shot Visual Question Answering](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c473b9c8897f50203fa23570687c6b30-Abstract-Conference.html).**<br>
+  *Akash Gupta, Amos Storkey, Mirella Lapata.*<br>
+  School of Informatics, University of Edinburgh.<br>
+  <img src="https://img.shields.io/badge/ICLR%202026-orange" alt="ICLR" align="top">  <img src="https://img.shields.io/badge/Few--Shot%20Learning-607d8b" alt="Few-Shot Learning" align="top">  <img src="https://img.shields.io/badge/VQA-8e44ad" alt="VQA" align="top">  <img src="https://img.shields.io/badge/MLLM-orange" alt="MLLM" align="top">  <a href="https://github.com/akashgupta97/MAPD"><img src="https://img.shields.io/github/stars/akashgupta97/MAPD.svg?style=social&label=Star" alt="Star" align="top"></a>
 - **[The Second Challenge on Cross-Domain Few-Shot Object Detection at NTIRE 2026: Methods and Results](https://arxiv.org/abs/2604.11998).**<br>
   *Xingyu Qiu, Yuqian Fu, Jiawei Geng, Bin Ren, Jiancheng Pan, Zongwei Wu, Hao Tang, Yanwei Fu, Radu Timofte, Nicu Sebe, et al.*<br>
   <img src="https://img.shields.io/badge/CVPRW%202026-red" alt="CVPRW" align="top">  <img src="https://img.shields.io/badge/Object%20Detection-007ec6" alt="Object Detection" align="top">  <a href="https://github.com/ohMargin/NTIRE2026_CDFSOD"><img src="https://img.shields.io/github/stars/ohMargin/NTIRE2026_CDFSOD.svg?style=social&label=Star" alt="Star" align="top"></a>
