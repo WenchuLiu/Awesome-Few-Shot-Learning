@@ -130,6 +130,9 @@ Collect some papers about few-shot learning for computer vision.
   *Heng Tian, Dequan Gong, Tingyi Chen, Shaobo Ma, Su Liu, Fubo Zhang.*<br>
   Guangdong Institute of Intelligence Science and Technology; Faculty of Applied Sciences, Macao Polytechnic University; School of Remote Sensing Science and Technology, Sun Yat-sen University.<br>
   <img src="https://img.shields.io/badge/arXiv%202026-b31b1b" alt="arXiv" align="top">  <img src="https://img.shields.io/badge/Object%20Detection-007ec6" alt="Object Detection" align="top">  <img src="https://img.shields.io/badge/Few--Shot%20Learning-607d8b" alt="Few-Shot Learning" align="top">
+- **[Stabilizing Few-Shot Object Detection with Language-Conditioned Probabilistic Prototypes](https://www.scholar-inbox.com/paper/WU2026NeurIPS_Stabilizing_Few_Shot_Object).**<br>
+  *Jiaying Wu, Yuchun Zhao, Lei Shi, Jia Luo, Dongmei Wei, Feifei Kou, Pengfei Zhang, Zhaoman Zhong.*<br>
+  <img src="https://img.shields.io/badge/NeurIPS%202026-6A5ACD" alt="NeurIPS" align="top">  <img src="https://img.shields.io/badge/Object%20Detection-007ec6" alt="Object Detection" align="top">  <img src="https://img.shields.io/badge/Few--Shot%20Learning-607d8b" alt="Few-Shot Learning" align="top">
 
 ### 2025
 
